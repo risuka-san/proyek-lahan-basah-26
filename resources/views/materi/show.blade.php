@@ -12,6 +12,26 @@
             ? round(($materialNumber / $totalMaterials) * 100)
             : 0;
 
+        // Foto pendukung untuk materi yang memiliki lebih dari satu gambar.
+        $supportingImages = [
+            4 => [
+                [
+                    'path' => 'images/materi/flora-fauna/ffi-03-pendukung.webp',
+                    'alt' => 'Burung cenderawasih, contoh fauna kawasan Australis',
+                    'caption' => 'Burung cenderawasih merupakan salah satu fauna khas kawasan Australis di Indonesia bagian timur.',
+                ],
+            ],
+            20 => [
+                [
+                    'path' => 'images/materi/sumber-daya-alam/sda-05-pendukung.jpg',
+                    'alt' => 'Perkebunan kelapa sawit',
+                    'caption' => 'Perkebunan kelapa sawit merupakan salah satu bentuk pemanfaatan sumber daya lahan untuk kegiatan perkebunan.',
+                ],
+            ],
+        ];
+
+        $materialSupportingImages = $supportingImages[$material->id] ?? [];
+
         // Ilustrasi vektor flat 2D berdasarkan kelompok materi Geografi.
         $levelIllustrations = [
             'BIO' => '<svg viewBox="0 0 64 64" role="img" aria-label="Biosfer"><circle cx="32" cy="32" r="27" fill="#B8DDBB"/><path d="M12 25l12-9 9 5-3 12-13 4zM37 13l12 8 5 12-10 5-7-8zM23 43l10-7 12 5-3 11-13-1z" fill="#4F9665"/><path d="M32 5v54M5 32h54" stroke="#2E7D4F" stroke-width="1.5" opacity=".35"/></svg>',
@@ -760,6 +780,21 @@
 
                     </figure>
                 @endif
+
+                {{-- SUPPORTING MATERIAL IMAGES --}}
+                @foreach($materialSupportingImages as $supportingImage)
+                    <figure class="material-image material-image-supporting">
+                        <img
+                            src="{{ asset($supportingImage['path']) }}"
+                            alt="{{ $supportingImage['alt'] }}"
+                            loading="lazy"
+                        >
+                        <figcaption>
+                            {{ $supportingImage['caption'] }}
+                        </figcaption>
+                    </figure>
+                @endforeach
+
                 <!-- MATERIAL CONTENT -->
 
                 <div class="material-body">

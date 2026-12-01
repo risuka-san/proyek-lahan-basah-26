@@ -34,6 +34,9 @@ Keberadaan biosfer menunjukkan bahwa kehidupan tersebar di berbagai bagian Bumi.
 TEXT,
                 'fakta_angka' => 'Lapisan kehidupan',
                 'fakta_teks' => 'Biosfer menjadi jenjang kehidupan tertinggi di Bumi.',
+                'gambar' => 'images/materi/biosfer/bio-01.jpg',
+                'gambar_caption' => 'Biosfer merupakan ruang kehidupan yang mencakup berbagai lingkungan di permukaan Bumi.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -63,6 +66,9 @@ Bioma merupakan kumpulan ekosistem pada wilayah geografis dengan iklim dan kondi
 TEXT,
                 'fakta_angka' => '5 jenjang kehidupan',
                 'fakta_teks' => 'Individu, populasi, komunitas, ekosistem, dan bioma.',
+                'gambar' => 'images/materi/biosfer/bio-02.jpg',
+                'gambar_caption' => 'Jenjang organisasi kehidupan menunjukkan hubungan dari organisme hingga ekosistem.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -94,6 +100,9 @@ Hubungan antarmakhluk hidup, termasuk aktivitas manusia, dapat memengaruhi keber
 TEXT,
                 'fakta_angka' => '5 faktor utama',
                 'fakta_teks' => 'Iklim, tanah, relief, air, dan faktor biotik.',
+                'gambar' => 'images/materi/biosfer/bio-03.png',
+                'gambar_caption' => 'Persebaran flora dan fauna dipengaruhi oleh kondisi lingkungan dan kemampuan adaptasi.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -114,6 +123,9 @@ Perbedaan kondisi lingkungan tersebut membuat organisme memiliki bentuk adaptasi
 TEXT,
                 'fakta_angka' => 'Beragam kondisi fisik',
                 'fakta_teks' => 'Iklim, tanah, air, dan ketinggian memengaruhi kehidupan.',
+                'gambar' => 'images/materi/biosfer/bio-04.webp',
+                'gambar_caption' => 'Kondisi fisik wilayah memengaruhi jenis organisme yang dapat hidup di dalamnya.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -138,6 +150,9 @@ Keseimbangan ekosistem bergantung pada hubungan antara komponen biotik dan abiot
 TEXT,
                 'fakta_angka' => '2 komponen utama',
                 'fakta_teks' => 'Ekosistem tersusun atas komponen biotik dan abiotik.',
+                'gambar' => 'images/materi/biosfer/bio-05.webp',
+                'gambar_caption' => 'Interaksi komponen biotik dan abiotik membentuk keseimbangan ekosistem.',
+                'gambar_sumber' => null,
             ],
 
             // =====================================================
@@ -163,6 +178,9 @@ Perbedaan iklim dan kondisi geografis menyebabkan bioma di dunia memiliki karakt
 TEXT,
                 'fakta_angka' => 'Wilayah geografis luas',
                 'fakta_teks' => 'Bioma terbentuk dari interaksi iklim, tanah, air, dan organisme.',
+                'gambar' => 'images/materi/bioma/bioma01.webp',
+                'gambar_caption' => 'Bioma merupakan wilayah luas dengan karakteristik iklim, vegetasi, dan fauna tertentu.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -200,6 +218,9 @@ Didominasi rerumputan dengan jumlah pepohonan yang relatif sedikit.
 TEXT,
                 'fakta_angka' => '7 jenis bioma',
                 'fakta_teks' => 'Hutan tropis, hutan musim, hutan gugur, taiga, tundra, gurun, dan padang rumput.',
+                'gambar' => 'images/materi/bioma/bioma02.jpg',
+                'gambar_caption' => 'Dunia memiliki beragam bioma, seperti hutan hujan tropis, taiga, tundra, gurun, dan padang rumput.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -220,6 +241,9 @@ Kemampuan adaptasi turut menentukan organisme yang mampu bertahan di suatu wilay
 TEXT,
                 'fakta_angka' => 'Faktor lingkungan',
                 'fakta_teks' => 'Persebaran organisme dipengaruhi iklim, tanah, air, relief, dan faktor biotik.',
+                'gambar' => 'images/materi/bioma/bioma03.webp',
+                'gambar_caption' => 'Persebaran organisme dunia dipengaruhi oleh iklim, tanah, air, relief, dan faktor biotik.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -245,6 +269,9 @@ Setiap kawasan memiliki kondisi lingkungan dan keanekaragaman fauna yang berbeda
 TEXT,
                 'fakta_angka' => '6 kawasan fauna',
                 'fakta_teks' => 'Neartik, Neotropik, Australia, Oriental, Paleartik, dan Ethiopia.',
+                'gambar' => 'images/materi/bioma/bioma04.jpg',
+                'gambar_caption' => 'Kawasan zoogeografi membagi persebaran fauna dunia berdasarkan karakteristik wilayah.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -265,6 +292,9 @@ Padang rumput didominasi rerumputan dan menjadi habitat berbagai hewan pemakan t
 TEXT,
                 'fakta_angka' => 'Adaptasi organisme',
                 'fakta_teks' => 'Karakteristik flora dan fauna berkaitan dengan kondisi habitatnya.',
+                'gambar' => 'images/materi/bioma/bioma05.jpeg',
+                'gambar_caption' => 'Flora dan fauna memiliki adaptasi yang sesuai dengan karakteristik bioma tempat hidupnya.',
+                'gambar_sumber' => null,
             ],
 
             // =====================================================
@@ -294,6 +324,9 @@ Keanekaragaman flora dan fauna tersebut merupakan kekayaan alam yang perlu dijag
 TEXT,
                 'fakta_angka' => '3 kawasan persebaran',
                 'fakta_teks' => 'Asiatis, Peralihan, dan Australis.',
+                'gambar' => 'images/materi/flora-fauna/ffi-01.jpg',
+                'gambar_caption' => 'Indonesia memiliki keanekaragaman flora dan fauna yang tinggi dengan persebaran khas.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -314,6 +347,9 @@ Kelestarian fauna Asiatis menghadapi ancaman seperti kerusakan habitat, perburua
 TEXT,
                 'fakta_angka' => '4 wilayah utama',
                 'fakta_teks' => 'Sumatera, Jawa, Kalimantan, dan Bali.',
+                'gambar' => 'images/materi/flora-fauna/ffi-02.jpg',
+                'gambar_caption' => 'Orangutan Kalimantan merupakan salah satu contoh fauna kawasan Asiatis di Indonesia bagian barat.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -334,6 +370,9 @@ Garis Wallace memisahkan kawasan Asiatis dan Peralihan. Garis Weber digunakan se
 TEXT,
                 'fakta_angka' => '2 kawasan fauna',
                 'fakta_teks' => 'Peralihan dan Australis memiliki karakteristik fauna yang khas.',
+                'gambar' => 'images/materi/flora-fauna/ffi-03.webp',
+                'gambar_caption' => 'Komodo merupakan fauna khas kawasan Peralihan yang hidup secara alami di wilayah Nusa Tenggara.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -354,6 +393,9 @@ Perbedaan kondisi lingkungan menyebabkan jenis vegetasi yang tumbuh di setiap wi
 TEXT,
                 'fakta_angka' => 'Beragam vegetasi',
                 'fakta_teks' => 'Curah hujan dan suhu menjadi faktor penting persebaran flora Indonesia.',
+                'gambar' => 'images/materi/flora-fauna/ffi-04.avif',
+                'gambar_caption' => 'Rafflesia arnoldii merupakan salah satu tumbuhan khas Indonesia yang dikenal dengan ukuran bunganya yang besar.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -379,6 +421,9 @@ Pelestarian juga dapat dilakukan melalui perlindungan habitat, pemanfaatan sumbe
 TEXT,
                 'fakta_angka' => '4 bentuk kawasan',
                 'fakta_teks' => 'Hutan lindung, cagar alam, suaka margasatwa, dan taman nasional.',
+                'gambar' => 'images/materi/flora-fauna/ffi-05.jpg',
+                'gambar_caption' => 'Pelestarian habitat dan pengendalian kerusakan lingkungan penting untuk menjaga keanekaragaman hayati.',
+                'gambar_sumber' => null,
             ],
 
             // =====================================================
@@ -411,6 +456,9 @@ Penggolongan tersebut membantu manusia memahami karakteristik sumber daya alam d
 TEXT,
                 'fakta_angka' => '3 potensi penggunaan',
                 'fakta_teks' => 'Materi, energi, dan ruang merupakan klasifikasi berdasarkan potensi penggunaan.',
+                'gambar' => 'images/materi/sumber-daya-alam/sda-01.jpg',
+                'gambar_caption' => 'Sumber daya alam mencakup berbagai potensi alam yang dapat dimanfaatkan untuk memenuhi kebutuhan manusia.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -436,6 +484,9 @@ Pemanfaatan sumber daya kehutanan perlu memperhatikan kelestarian ekosistem agar
 TEXT,
                 'fakta_angka' => '4 jenis hutan',
                 'fakta_teks' => 'Hutan hujan tropis, hutan musim, sabana, dan mangrove.',
+                'gambar' => 'images/materi/sumber-daya-alam/sda-02.avif',
+                'gambar_caption' => 'Hutan menyediakan hasil alam sekaligus memiliki fungsi ekologis bagi keseimbangan lingkungan.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -462,6 +513,9 @@ Kegiatan pertambangan perlu dikelola dengan memperhatikan dampak lingkungan dan 
 TEXT,
                 'fakta_angka' => '7 contoh komoditas',
                 'fakta_teks' => 'Emas, perak, tembaga, bauksit, nikel, timah, dan intan.',
+                'gambar' => 'images/materi/sumber-daya-alam/sda-03.jpg',
+                'gambar_caption' => 'Pertambangan menghasilkan bahan mineral dan energi yang perlu dikelola dengan memperhatikan dampak lingkungan.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -482,6 +536,9 @@ Pengelolaan yang bertanggung jawab dapat dilakukan melalui pemanfaatan sumber da
 TEXT,
                 'fakta_angka' => 'Potensi hayati dan nonhayati',
                 'fakta_teks' => 'Sumber daya kelautan mendukung perikanan dan kehidupan masyarakat pesisir.',
+                'gambar' => 'images/materi/sumber-daya-alam/sda-04.jpg',
+                'gambar_caption' => 'Laut Indonesia memiliki potensi sumber daya hayati dan ekosistem yang perlu dijaga.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -508,6 +565,9 @@ Pengembangan seluruh potensi tersebut perlu memperhatikan kondisi lingkungan dan
 TEXT,
                 'fakta_angka' => '3 jenis wisata',
                 'fakta_teks' => 'Wisata alam, wisata budaya, dan wisata buatan.',
+                'gambar' => 'images/materi/sumber-daya-alam/sda-05.jpg',
+                'gambar_caption' => 'Sawah menggambarkan pemanfaatan sumber daya tanah dan air untuk kegiatan pertanian.',
+                'gambar_sumber' => null,
             ],
 
             // =====================================================
@@ -533,6 +593,9 @@ Kegiatan ekonomi seperti kehutanan, pertanian, dan pertambangan juga perlu mempe
 TEXT,
                 'fakta_angka' => 'Pengelolaan berkelanjutan',
                 'fakta_teks' => 'Pemanfaatan SDA perlu mempertimbangkan daya dukung lingkungan.',
+                'gambar' => 'images/materi/pengelolaan-lingkungan/pl-01.jpg',
+                'gambar_caption' => 'Pengelolaan sumber daya alam perlu mempertimbangkan ketersediaan dan daya dukung lingkungan.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -553,6 +616,9 @@ Pemanfaatan sumber daya secara bijaksana juga membutuhkan partisipasi masyarakat
 TEXT,
                 'fakta_angka' => '4 tahapan pertambangan',
                 'fakta_teks' => 'Eksplorasi, eksploitasi, pengolahan, dan pascatambang.',
+                'gambar' => 'images/materi/pengelolaan-lingkungan/pl-02.webp',
+                'gambar_caption' => 'Pemanfaatan sumber daya secara berkelanjutan menjaga manfaat alam bagi generasi mendatang.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -580,6 +646,9 @@ Pembangunan berkelanjutan perlu memperhatikan hubungan antara lingkungan alam da
 TEXT,
                 'fakta_angka' => '3 komponen lingkungan',
                 'fakta_teks' => 'Biotik, abiotik, dan sosial budaya.',
+                'gambar' => 'images/materi/pengelolaan-lingkungan/pl-03.webp',
+                'gambar_caption' => 'Lingkungan hidup terdiri atas komponen biotik, abiotik, dan sosial budaya yang saling berhubungan.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -606,6 +675,9 @@ Melalui AMDAL, perencanaan pembangunan diharapkan dapat mempertimbangkan aspek l
 TEXT,
                 'fakta_angka' => '5 fungsi AMDAL',
                 'fakta_teks' => 'AMDAL mendukung perencanaan dan pengambilan keputusan pembangunan.',
+                'gambar' => 'images/materi/pengelolaan-lingkungan/pl-04.webp',
+                'gambar_caption' => 'AMDAL membantu mengidentifikasi dan mempertimbangkan dampak suatu kegiatan terhadap lingkungan.',
+                'gambar_sumber' => null,
             ],
 
             [
@@ -628,6 +700,9 @@ Lingkungan yang terjaga akan memberikan manfaat bagi kehidupan manusia dan makhl
 TEXT,
                 'fakta_angka' => 'Upaya konservasi',
                 'fakta_teks' => 'Perlindungan kawasan dan keterlibatan masyarakat mendukung kelestarian lingkungan.',
+                'gambar' => 'images/materi/pengelolaan-lingkungan/pl-05.jpg',
+                'gambar_caption' => 'Konservasi dan perlindungan kawasan membantu menjaga kelestarian ekosistem dan keanekaragaman hayati.',
+                'gambar_sumber' => null,
             ],
         ];
 
@@ -650,11 +725,8 @@ TEXT,
                     );
                 }
 
-                // Mengosongkan gambar lama agar ilustrasi lahan basah
-                // tidak muncul pada materi Geografi yang baru.
-                $data['gambar'] = null;
-                $data['gambar_caption'] = null;
-                $data['gambar_sumber'] = null;
+                // Data gambar dan caption diambil dari pemetaan setiap materi.
+                // Sumber foto tetap null sampai URL/nama sumber asli diisi.
 
                 $record->fill($data);
                 $record->save();
